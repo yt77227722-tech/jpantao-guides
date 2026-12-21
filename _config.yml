@@ -1,0 +1,8 @@
+title: 日本原裝保健食品選購與規格對比指南
+description: 台灣消費者常研究的日本原裝營養補充品規格、成分標示、包裝辨識與跨境網購避坑攻略
+theme: jekyll-theme-cayman
+lang: zh-TW
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+show_downloads: false
